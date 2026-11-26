@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Ridgeline Mail Run — a bush-plane mail run over the Kestrel Isles</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<canvas id="gl"></canvas>
+<canvas id="hud"></canvas>
+
+<div id="menu" class="overlay">
+  <div class="panel">
+    <p class="kicker">MAKE.FUN · BEST FLIGHT GAME</p>
+    <h1 id="title">Ridgeline Mail Run</h1>
+    <p id="tagline" class="tagline">A bush-plane mail run over the Kestrel Isles</p>
+    <p class="intro">Fly the Kestrel K-9 out of Home Strip. Thread the golden mail rings,
+      mind your fuel, and bring her down gentle on the strip the sortie asks for.
+      Three sorties, one archipelago, no second chances for the airframe.</p>
+    <div id="sortie-list"></div>
+    <p class="controls">↑↓ pitch &nbsp;·&nbsp; ←→ bank &nbsp;·&nbsp; SHIFT / CTRL throttle &nbsp;·&nbsp;
+      F flaps &nbsp;·&nbsp; G gear &nbsp;·&nbsp; C camera &nbsp;·&nbsp; P pause &nbsp;·&nbsp; M sound</p>
+    <button id="mute-btn" class="ghost-btn">SOUND ON</button>
+  </div>
+</div>
+
+<div id="brief" class="overlay hidden">
+  <div class="panel">
+    <p class="kicker">BRIEFING</p>
+    <h2 id="brief-title"></h2>
+    <p id="brief-text" class="intro"></p>
+    <p id="brief-meta" class="meta"></p>
+    <button id="fly-btn" class="big-btn">FLY THIS SORTIE</button>
+    <button id="back-btn" class="ghost-btn">BACK</button>
+  </div>
+</div>
+
+<div id="debrief" class="overlay hidden">
+  <div class="panel">
+    <p class="kicker">DEBRIEF</p>
+    <h2 id="debrief-title"></h2>
+    <p id="debrief-text" class="intro"></p>
+    <button id="again-btn" class="big-btn">FLY IT AGAIN</button>
+    <button id="next-btn" class="big-btn">NEXT SORTIE</button>
+    <button id="menu-btn" class="ghost-btn">MAIN MENU</button>
+  </div>
+</div>
+
+<script type="module" src="src/main.js"></script>
+</body>
+</html>
